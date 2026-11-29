@@ -185,6 +185,114 @@ html.hide-time .msg .tm{display:none}
 html.noanim .msg,html.noanim .modal.on,html.noanim .mbox,html.noanim .toast.on{animation:none}
 html.fs-s .msg .tx{font-size:11px}
 html.fs-l .msg .tx{font-size:14.5px}
+
+/* Küçük pencere / mini mod */
+@media(max-height:520px){
+.side{width:38px;padding:4px 0;gap:4px;overflow-y:auto;overflow-x:hidden}
+.side-g{gap:4px}
+.si{width:30px;height:30px;border-radius:9px}
+.si .ico{width:15px;height:15px}
+.badge{min-width:13px;height:13px;font-size:8px;top:-3px;right:-3px;padding:0 3px}
+.top{height:30px;padding:0 8px}
+.top b{font-size:11px;gap:5px}
+.top .ico{width:13px;height:13px}
+.pill{padding:2px 7px;font-size:10px;gap:4px}
+.pill .ico{width:11px;height:11px}
+.scroll{padding:5px 6px;gap:4px}
+.msgs{padding:6px;gap:4px}
+.msg{padding:3px 8px;max-width:90%}
+.msg .hd{font-size:9px;margin-bottom:1px}
+.msg .nm{gap:3px}
+.msg .tx{font-size:11px;line-height:1.3}
+.msg .ft{margin-top:0;font-size:9px;line-height:1}
+.msg .rp{padding:2px 5px;font-size:9px;margin-bottom:3px}
+.ic-btn{width:22px;height:22px}
+.ic-btn .ico{width:12px;height:12px}
+.msg .ft .ic-btn{width:16px!important;height:14px!important}
+.rxc{padding:1px 5px;font-size:10px}
+.bar{padding:4px 6px;gap:4px}
+.bar .inp{min-height:26px;padding:3px 10px;font-size:11px}
+.sendb{width:26px;height:26px}
+.sendb .ico{width:13px;height:13px}
+.typ{height:10px;font-size:9px;padding:0 8px}
+.chips{padding:4px 8px}
+.chip{padding:2px 7px;font-size:9px}
+.row{padding:3px 6px;gap:6px}
+.cat{margin:5px 3px 1px;font-size:9px}
+.uside{width:110px;margin:5px 5px 5px 0}
+.uhd{padding:5px 8px;font-size:10px}
+.btn,.btn.ghost,.btn.warn,.btn.red{min-height:22px;padding:3px 8px;font-size:10px;border-radius:7px}
+.btn.sm{min-height:20px;padding:2px 6px;font-size:9px}
+.inp{min-height:26px;padding:3px 8px;font-size:11px;margin-bottom:4px}
+.modal{padding:6px}
+.mbox{max-width:250px;max-height:94vh;border-radius:12px}
+.mhead{padding:6px 10px;font-size:11px}
+.mbody{padding:7px;gap:4px}
+.sec{padding:6px;gap:4px}
+.setrow{padding:2px 0;font-size:10px}
+.rxb{min-height:26px;font-size:13px;padding:2px 0}
+.box{max-width:220px;padding:10px}
+.t{font-size:13px}
+.overlay{padding:6px}
+.toast{top:36px;padding:5px 9px;font-size:10px}
+.grid .av{font-size:11px}
+.note{margin:10px 0}
+.mention{bottom:36px}
+.evt{font-size:9px;padding:2px 8px}
+.rtag{font-size:7px}
+}
+html.mini .side{width:38px;padding:4px 0;gap:4px;overflow-y:auto;overflow-x:hidden}
+html.mini .side-g{gap:4px}
+html.mini .si{width:30px;height:30px;border-radius:9px}
+html.mini .si .ico{width:15px;height:15px}
+html.mini .badge{min-width:13px;height:13px;font-size:8px;top:-3px;right:-3px;padding:0 3px}
+html.mini .top{height:30px;padding:0 8px}
+html.mini .top b{font-size:11px;gap:5px}
+html.mini .top .ico{width:13px;height:13px}
+html.mini .pill{padding:2px 7px;font-size:10px;gap:4px}
+html.mini .pill .ico{width:11px;height:11px}
+html.mini .scroll{padding:5px 6px;gap:4px}
+html.mini .msgs{padding:6px;gap:4px}
+html.mini .msg{padding:3px 8px;max-width:90%}
+html.mini .msg .hd{font-size:9px;margin-bottom:1px}
+html.mini .msg .nm{gap:3px}
+html.mini .msg .tx{font-size:11px;line-height:1.3}
+html.mini .msg .ft{margin-top:0;font-size:9px;line-height:1}
+html.mini .msg .rp{padding:2px 5px;font-size:9px;margin-bottom:3px}
+html.mini .ic-btn{width:22px;height:22px}
+html.mini .ic-btn .ico{width:12px;height:12px}
+html.mini .msg .ft .ic-btn{width:16px!important;height:14px!important}
+html.mini .rxc{padding:1px 5px;font-size:10px}
+html.mini .bar{padding:4px 6px;gap:4px}
+html.mini .bar .inp{min-height:26px;padding:3px 10px;font-size:11px}
+html.mini .sendb{width:26px;height:26px}
+html.mini .sendb .ico{width:13px;height:13px}
+html.mini .typ{height:10px;font-size:9px;padding:0 8px}
+html.mini .chips{padding:4px 8px}
+html.mini .chip{padding:2px 7px;font-size:9px}
+html.mini .row{padding:3px 6px;gap:6px}
+html.mini .cat{margin:5px 3px 1px;font-size:9px}
+html.mini .uside{width:110px;margin:5px 5px 5px 0}
+html.mini .uhd{padding:5px 8px;font-size:10px}
+html.mini .btn,html.mini .btn.ghost,html.mini .btn.warn,html.mini .btn.red{min-height:22px;padding:3px 8px;font-size:10px;border-radius:7px}
+html.mini .btn.sm{min-height:20px;padding:2px 6px;font-size:9px}
+html.mini .inp{min-height:26px;padding:3px 8px;font-size:11px;margin-bottom:4px}
+html.mini .modal{padding:6px}
+html.mini .mbox{max-width:250px;max-height:94vh;border-radius:12px}
+html.mini .mhead{padding:6px 10px;font-size:11px}
+html.mini .mbody{padding:7px;gap:4px}
+html.mini .sec{padding:6px;gap:4px}
+html.mini .setrow{padding:2px 0;font-size:10px}
+html.mini .rxb{min-height:26px;font-size:13px;padding:2px 0}
+html.mini .box{max-width:220px;padding:10px}
+html.mini .t{font-size:13px}
+html.mini .overlay{padding:6px}
+html.mini .toast{top:36px;padding:5px 9px;font-size:10px}
+html.mini .grid .av{font-size:11px}
+html.mini .note{margin:10px 0}
+html.mini .mention{bottom:36px}
+html.mini .evt{font-size:9px;padding:2px 8px}
+html.mini .rtag{font-size:7px}
 </style>
 </head>
 <body>
@@ -238,7 +346,7 @@ html.fs-l .msg .tx{font-size:14.5px}
       <div class="uscroll">
         <div class="h">Çevrimiçi</div><div id="pOn" style="display:flex;flex-direction:column;gap:5px"></div>
         <div class="h">Çevrimdışı</div><div id="pOff" style="display:flex;flex-direction:column;gap:5px"></div>
-          </div>
+      </div>
     </div>
   </div>
   <div class="toast" id="toast" onclick="this.classList.remove('on')"></div>
@@ -269,6 +377,7 @@ html.fs-l .msg .tx{font-size:14.5px}
       <div class="setrow">Arka plan partikülleri<span class="switch" id="sw-particles" onclick="toggleSet('particles')"></span></div>
       <div class="setrow">Mesaj saatleri<span class="switch" id="sw-time" onclick="toggleSet('time')"></span></div>
       <div class="setrow">Animasyonlar<span class="switch" id="sw-anim" onclick="toggleSet('anim')"></span></div>
+      <div class="setrow">Mini mod (küçük pencere)<span class="switch" id="sw-mini" onclick="toggleSet('mini')"></span></div>
       <div class="setrow">Yazı boyutu<span style="display:flex;gap:4px"><button class="btn sm" id="fs-s" onclick="setFs('s')">A-</button><button class="btn sm" id="fs-m" onclick="setFs('m')">A</button><button class="btn sm" id="fs-l" onclick="setFs('l')">A+</button></span></div>
     </div>
     <div class="sec">
@@ -519,13 +628,13 @@ function applyStyle() {
   if (ac) document.documentElement.style.setProperty('--admin', ac);
 }
 const particlesOn = () => S.style.particles !== false && !prefs().particlesOff;
-const SWK = { sound: 'soundOff', toast: 'toastOff', mute: 'mute', particles: 'particlesOff', time: 'noTime', anim: 'noAnim' };
+const SWK = { sound: 'soundOff', toast: 'toastOff', mute: 'mute', particles: 'particlesOff', time: 'noTime', anim: 'noAnim', mini: 'mini' };
 const savePrefs = p => { localStorage.setItem('sba_prefs', JSON.stringify(p)); S.prefs = p; applyPrefs(); paintSettings(); };
 window.toggleSet = k => { const p = { ...prefs() }, key = SWK[k]; p[key] = !p[key]; savePrefs(p); };
 window.setFs = f => savePrefs({ ...prefs(), fs: f });
 function applyPrefs() {
   const p = prefs(), c = document.documentElement.classList;
-  c.toggle('hide-time', !!p.noTime); c.toggle('noanim', !!p.noAnim);
+  c.toggle('mini', !!p.mini); c.toggle('hide-time', !!p.noTime); c.toggle('noanim', !!p.noAnim);
   c.toggle('fs-s', p.fs === 's'); c.toggle('fs-l', p.fs === 'l');
 }
 function paintSettings() {
@@ -536,6 +645,7 @@ function paintSettings() {
   $('sw-particles')?.classList.toggle('on', !p.particlesOff);
   $('sw-time')?.classList.toggle('on', !p.noTime);
   $('sw-anim')?.classList.toggle('on', !p.noAnim);
+  $('sw-mini')?.classList.toggle('on', !!p.mini);
   ['s', 'm', 'l'].forEach(f => $('fs-' + f)?.classList.toggle('ghost', (p.fs || 'm') !== f));
 }
 S.prefs = JSON.parse(localStorage.getItem('sba_prefs') || '{}'); applyPrefs();
@@ -849,7 +959,7 @@ window.declineReq = async u => {
   await remove(ref(db, `outgoing/${u}/${S.me.uid}`)).catch(() => {});
 };
 window.blockUser = async u => {
-  if (!await askConfirm('Bu kişiyi engellemek istiyor musunuz?')) return;
+    if (!await askConfirm('Bu kişiyi engellemek istiyor musunuz?')) return;
   await set(ref(db, `blocks/${S.me.uid}/${u}`), true).catch(()=>{});
   await remove(ref(db, `friends/${S.me.uid}/${u}`)).catch(()=>{});
   await remove(ref(db, `friends/${u}/${S.me.uid}`)).catch(()=>{});
@@ -933,7 +1043,7 @@ window.openProfile = u => {
   let b = '';
   if (me) b = `<button class="btn" onclick="closeM('profM');openSettings()">Ayarlar</button>`;
   else {
-        if (S.friends[u]) b += `<button class="btn" onclick="closeM('profM');go('dm','${u}')">Mesaj Gönder</button><button class="btn" onclick="closeM('profM');blockUser('${u}')">Engelle</button><button class="btn" onclick="closeM('profM');unfriend('${u}')">Arkadaşlıktan Sil</button>`;
+    if (S.friends[u]) b += `<button class="btn" onclick="closeM('profM');go('dm','${u}')">Mesaj Gönder</button><button class="btn" onclick="closeM('profM');blockUser('${u}')">Engelle</button><button class="btn" onclick="closeM('profM');unfriend('${u}')">Arkadaşlıktan Sil</button>`;
     else if (S.inReq[u]) b += `<button class="btn" onclick="closeM('profM');acceptReq('${u}')">Kabul Et</button><button class="btn" onclick="closeM('profM');declineReq('${u}')">Reddet</button>`;
     else if (S.outReq[u]) b += `<button class="btn" onclick="closeM('profM');cancelOut('${u}')">İsteği İptal Et</button>`;
     else b += `<button class="btn" onclick="closeM('profM');addFriend('${u}')">Arkadaş Ekle</button>`;
@@ -1150,7 +1260,7 @@ window.copyMsgFromMenu = async () => {
     }
     closeM('msgM'); notify('Mesaj panoya kopyalandı.');
   } catch (e) { notify('Kopyalanamadı. Tarayıcı izinlerini kontrol edin.'); }
-};
+  };
 window.openMsgMenu = (path, id) => {
   const m = msgAt(path, id); if (!m || !S.view?.t) return;
   const mine = m.senderUid === S.me.uid, ch = S.view.kind === 'chan' ? allChans()[S.view.key] : null;
@@ -1256,7 +1366,7 @@ $('content').addEventListener('touchstart', e => {
 $('content').addEventListener('touchmove', e => {
   if (!swEl) return;
   const mx = e.touches[0].clientX - swX, my = e.touches[0].clientY - swY;
-    if (Math.abs(mx) > 8 || Math.abs(my) > 8) { lpCancel(); swMoved = true; }
+  if (Math.abs(mx) > 8 || Math.abs(my) > 8) { lpCancel(); swMoved = true; }
   if (Math.abs(my) > Math.abs(mx)) return;
   const dx = Math.max(0, Math.min(80, mx));
   swEl.style.transform = `translateX(${dx}px)`;
