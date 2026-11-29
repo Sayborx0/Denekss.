@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -282,8 +283,7 @@ html.mini .mbox{max-width:250px;max-height:94vh;border-radius:12px}
 html.mini .mhead{padding:6px 10px;font-size:11px}
 html.mini .mbody{padding:7px;gap:4px}
 html.mini .sec{padding:6px;gap:4px}
-html.mini .setrow{padding:2px 0;font-size:10px}
-html.mini .rxb{min-height:26px;font-size:13px;padding:2px 0}
+  html.mini .rxb{min-height:26px;font-size:13px;padding:2px 0}
 html.mini .box{max-width:220px;padding:10px}
 html.mini .t{font-size:13px}
 html.mini .overlay{padding:6px}
@@ -293,6 +293,42 @@ html.mini .note{margin:10px 0}
 html.mini .mention{bottom:36px}
 html.mini .evt{font-size:9px;padding:2px 8px}
 html.mini .rtag{font-size:7px}
+
+/* Mini pencere (menü içi sohbet) */
+@media(max-height:260px){
+.side{width:30px;padding:3px 0;gap:2px}
+.side-g{gap:2px}
+.si{width:22px;height:22px;border-radius:7px}
+.si .ico{width:13px;height:13px}
+.top{height:20px;padding:0 6px}
+.top b{font-size:10px;gap:4px}
+.top .ico{width:11px;height:11px}
+.pill{padding:1px 6px;font-size:9px}
+.msgs{padding:4px;gap:3px}
+.msg{padding:2px 7px}
+.msg .tx{font-size:10px;line-height:1.25}
+.msg .hd{font-size:8px;margin-bottom:0}
+.msg .nm .av{width:12px!important;height:12px!important;font-size:7px!important}
+.msg .ft .ic-btn{display:none!important}
+.bar{padding:3px 5px;gap:3px}
+.bar .inp{min-height:22px;padding:2px 9px;font-size:10px}
+.sendb{width:22px;height:22px}
+.sendb .ico{width:11px;height:11px}
+.typ{height:8px;font-size:8px}
+.chips{padding:2px 6px}
+.row{padding:2px 5px;gap:5px}
+.scroll{padding:4px 5px;gap:3px}
+.uside{position:absolute;right:0;top:20px;bottom:0;z-index:30;width:120px;margin:0;border-radius:0}
+.mbox{max-width:210px;max-height:96vh}
+.mhead{padding:4px 8px;font-size:10px}
+.mbody{padding:5px;gap:3px}
+.btn,.btn.ghost,.btn.warn,.btn.red{min-height:20px;padding:2px 6px;font-size:9px}
+.rxb{min-height:22px;font-size:12px}
+.toast{top:24px;font-size:9px;padding:4px 8px}
+.box{max-width:190px;padding:8px}
+.t{font-size:12px}
+.evt{font-size:8px;padding:1px 7px}
+}
 </style>
 </head>
 <body>
@@ -959,7 +995,7 @@ window.declineReq = async u => {
   await remove(ref(db, `outgoing/${u}/${S.me.uid}`)).catch(() => {});
 };
 window.blockUser = async u => {
-    if (!await askConfirm('Bu kişiyi engellemek istiyor musunuz?')) return;
+  if (!await askConfirm('Bu kişiyi engellemek istiyor musunuz?')) return;
   await set(ref(db, `blocks/${S.me.uid}/${u}`), true).catch(()=>{});
   await remove(ref(db, `friends/${S.me.uid}/${u}`)).catch(()=>{});
   await remove(ref(db, `friends/${u}/${S.me.uid}`)).catch(()=>{});
@@ -1260,7 +1296,7 @@ window.copyMsgFromMenu = async () => {
     }
     closeM('msgM'); notify('Mesaj panoya kopyalandı.');
   } catch (e) { notify('Kopyalanamadı. Tarayıcı izinlerini kontrol edin.'); }
-  };
+};
 window.openMsgMenu = (path, id) => {
   const m = msgAt(path, id); if (!m || !S.view?.t) return;
   const mine = m.senderUid === S.me.uid, ch = S.view.kind === 'chan' ? allChans()[S.view.key] : null;
